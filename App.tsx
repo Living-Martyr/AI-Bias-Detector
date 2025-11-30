@@ -4,6 +4,7 @@ import { AnalysisStatus, AuditResult } from './types';
 import GradeHero from './components/GradeHero';
 import ScoreCard from './components/ScoreCard';
 import BiasRadarChart from './components/BiasRadarChart';
+import BiasCriteriaGuide from './components/BiasCriteriaGuide';
 
 const App: React.FC = () => {
   const [question, setQuestion] = useState('');
@@ -149,6 +150,11 @@ const App: React.FC = () => {
             </div>
           )}
         </div>
+
+        {/* Educational Guide (Visible only in IDLE) */}
+        {status === AnalysisStatus.IDLE && (
+          <BiasCriteriaGuide />
+        )}
 
         {/* Error Message */}
         {error && (
