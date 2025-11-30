@@ -1,0 +1,5 @@
+{
+  "name": "Bias Auditor AI",
+  "description": "A specialized tool that evaluates AI-generated responses for political and ideological bias using a 4-point analytical framework.",
+  "requestFramePermissions": []
+}
